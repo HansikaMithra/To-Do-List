@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>My Tasks</h1>
+            <p id="date-display"></p>
+        </header>
+        
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+            <button type="submit" id="add-btn">Add</button>
+        </form>
+
+        <ul id="todo-list">
+            <!-- Tasks will be injected here by JS -->
+        </ul>
+
+        <div class="stats">
+            <span id="items-left">0 tasks remaining</span>
+            <button id="clear-completed">Clear Completed</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
